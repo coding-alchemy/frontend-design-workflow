@@ -1,0 +1,18 @@
+---
+version: v2
+title: 前端设计工作流架构
+size:
+- 1080
+- 682
+theme:
+  colors:
+    paper: "#F4F5F0"
+    ink: "#172F34"
+    secondary: "#415D60"
+    teal: "#0D7566"
+    rule: "#BCCDC5"
+    white: "#FFFFFF"
+    light: "#E5F1EA"
+    inverse: "#EEF8F4"
+pages:
+- pages/architecture.page

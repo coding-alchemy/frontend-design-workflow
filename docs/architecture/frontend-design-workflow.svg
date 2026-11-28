@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 682" width="1080" height="682" role="img" aria-labelledby="diagram-title diagram-desc">
+<title id="diagram-title">前端设计工作流架构</title>
+<desc id="diagram-desc">用户请求进入单一公共入口 SKILL.md，由模型按需读取视觉方向、专项技巧和验证反馈。参考材料与许可随包分发，目标项目、反馈目录与维护资料位于包外。</desc>
+<rect width="1080" height="682" fill="#F4F5F0"/>
+<text id="title" x="54" y="69.6" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="46" font-weight="700" fill="#172F34">前端设计工作流架构</text>
+<text id="subtitle" x="56" y="110.3" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="23" font-weight="400" fill="#415D60">一个入口随任务选读，模型宿主执行实际动作</text>
+<rect id="distribution" x="54" y="198" width="972" height="323" fill="#FFFFFF" stroke="#BCCDC5" stroke-width="1"/>
+<line id="header-separator" x1="75" y1="249" x2="1005" y2="249" stroke="#BCCDC5" stroke-width="1"/>
+<text id="scope" x="76" y="231.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" fill="#0D7566">独立分发目录</text>
+<text id="path" x="461" y="231.6" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="21" font-weight="400" fill="#415D60">skills/frontend-design-workflow/</text>
+<text id="request" x="56" y="156.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="25" font-weight="700" fill="#172F34">用户请求与项目材料</text>
+<text id="request-detail" x="57" y="186.1" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#415D60">目标、现状、约束与授权</text>
+<rect id="entry" x="74" y="276" width="251" height="174" fill="#172F34"/>
+<text id="entry-title" x="94" y="323.9" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="32" font-weight="700" fill="#FFFFFF">SKILL.md</text>
+<text id="entry-role" x="96" y="369.2" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#EEF8F4">公共入口</text>
+<text id="entry-detail" x="96" y="410.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#EEF8F4">明确目标，按需读参考</text>
+<line id="request-entry" x1="373" y1="154" x2="373" y2="341" stroke="#0D7566" stroke-width="2"/>
+<line id="request-elbow" x1="373" y1="341" x2="328" y2="341" stroke="#0D7566" stroke-width="2"/>
+<polygon points="328,341 336,337 336,345" fill="#0D7566"/>
+<line id="input-start" x1="320" y1="154" x2="373" y2="154" stroke="#0D7566" stroke-width="2"/>
+<text id="reference-group" x="461" y="276.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="700" fill="#0D7566">三份主要参考</text>
+<line id="out-of-entry" x1="325" y1="382" x2="417" y2="382" stroke="#0D7566" stroke-width="2"/>
+<line id="route-spine" x1="417" y1="303" x2="417" y2="433" stroke="#0D7566" stroke-width="2"/>
+<line id="visual-route" x1="417" y1="303" x2="451" y2="303" stroke="#0D7566" stroke-width="2"/>
+<polygon points="451,303 443,307 443,299" fill="#0D7566"/>
+<text id="visual-file" x="461" y="311.2" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#172F34">visual-direction.md</text>
+<text id="visual-role" x="463" y="335.1" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#415D60">形成视觉方向、规则与参考迁移方案</text>
+<line id="techniques-route" x1="417" y1="368" x2="451" y2="368" stroke="#0D7566" stroke-width="2"/>
+<polygon points="451,368 443,372 443,364" fill="#0D7566"/>
+<text id="techniques-file" x="461" y="376.2" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#172F34">improvement-techniques.md</text>
+<text id="techniques-role" x="463" y="400.1" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#415D60">按问题优化、专项打磨或独立评估</text>
+<line id="validation-route" x1="417" y1="433" x2="451" y2="433" stroke="#0D7566" stroke-width="2"/>
+<polygon points="451,433 443,437 443,429" fill="#0D7566"/>
+<text id="validation-file" x="461" y="441.2" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="24" font-weight="700" fill="#172F34">validation-and-feedback.md</text>
+<text id="validation-role" x="463" y="465.1" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="400" fill="#415D60">核验页面、收尾记录与历史回顾</text>
+<rect id="resources" x="74" y="478" width="932" height="31" fill="#E5F1EA"/>
+<text id="resources-note" x="88" y="499.1" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="18" font-weight="700" fill="#0D7566">按需阅读 references/materials/　·　随包保留 licenses/</text>
+<line id="deliverable-stem" x1="137" y1="521" x2="137" y2="544" stroke="#0D7566" stroke-width="2"/>
+<polygon points="137,544 133,536 141,536" fill="#0D7566"/>
+<text id="outputs" x="55" y="581.7" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#172F34">页面与使用反馈</text>
+<text id="outputs-detail" x="56" y="616.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#415D60">获准改动 → 目标项目　·　验收与评估 → 用户</text>
+<text id="records-detail" x="56" y="647.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#415D60">获准保存的 Markdown → 包外反馈目录</text>
+<line id="footer-divider" x1="528" y1="557" x2="528" y2="650" stroke="#BCCDC5" stroke-width="1"/>
+<text id="maintenance" x="552" y="581.7" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="27" font-weight="700" fill="#172F34">仓库维护资料</text>
+<text id="maintenance-files" x="553" y="616.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#415D60">SOURCES.md　·　upstream/　·　specs/</text>
+<text id="maintenance-detail" x="553" y="647.0" font-family="Arial, PingFang SC, Hiragino Sans GB, Noto Sans CJK SC, sans-serif" font-size="19" font-weight="400" fill="#415D60">供维护者回查来源、许可与验收</text>
+</svg>

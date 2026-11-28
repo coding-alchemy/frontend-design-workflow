@@ -1,0 +1,671 @@
+---
+pageType: content
+background:
+  type: solid
+  color: "$paper"
+elements:
+- elementId: title
+  elementType: text
+  bounds:
+  - 54
+  - 26
+  - 972
+  - 56
+  content:
+    text: 前端设计工作流架构
+    fontSize: 46
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: subtitle
+  elementType: text
+  bounds:
+  - 56
+  - 86
+  - 970
+  - 33
+  content:
+    text: 一个入口随任务选读，模型宿主执行实际动作
+    fontSize: 23
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: distribution
+  elementType: shape
+  shapeName: rect
+  bounds:
+  - 54
+  - 198
+  - 972
+  - 323
+  fill:
+    type: solid
+    color: "$white"
+  border:
+    style: solid
+    width: 1
+    color: "$rule"
+- elementId: header-separator
+  elementType: line
+  bounds:
+  - 75
+  - 249
+  - 930
+  - 1
+  viewBox:
+  - 930
+  - 1
+  points: 0,0 930,0
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: "$rule"
+- elementId: scope
+  elementType: text
+  bounds:
+  - 76
+  - 210
+  - 172
+  - 29
+  content:
+    text: 独立分发目录
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$teal"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: path
+  elementType: text
+  bounds:
+  - 461
+  - 209
+  - 533
+  - 31
+  content:
+    text: skills/frontend-design-workflow/
+    fontSize: 21
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: request
+  elementType: text
+  bounds:
+  - 56
+  - 130
+  - 306
+  - 35
+  content:
+    text: 用户请求与项目材料
+    fontSize: 25
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: request-detail
+  elementType: text
+  bounds:
+  - 57
+  - 166
+  - 386
+  - 28
+  content:
+    text: 目标、现状、约束与授权
+    fontSize: 18
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: entry
+  elementType: shape
+  shapeName: rect
+  bounds:
+  - 74
+  - 276
+  - 251
+  - 174
+  fill:
+    type: solid
+    color: "$ink"
+- elementId: entry-title
+  elementType: text
+  bounds:
+  - 94
+  - 292
+  - 200
+  - 42
+  content:
+    text: SKILL.md
+    fontSize: 32
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$white"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: entry-role
+  elementType: text
+  bounds:
+  - 96
+  - 344
+  - 208
+  - 34
+  content:
+    text: 公共入口
+    fontSize: 24
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$inverse"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: entry-detail
+  elementType: text
+  bounds:
+  - 96
+  - 389
+  - 222
+  - 29
+  content:
+    text: 明确目标，按需读参考
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$inverse"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: request-entry
+  elementType: line
+  bounds:
+  - 373
+  - 154
+  - 1
+  - 187
+  viewBox:
+  - 1
+  - 187
+  points: 0,0 0,187
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+- elementId: request-elbow
+  elementType: line
+  bounds:
+  - 328
+  - 341
+  - 45
+  - 1
+  viewBox:
+  - 45
+  - 1
+  points: 45,0 0,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+  arrow:
+  - null
+  - arrow
+- elementId: input-start
+  elementType: line
+  bounds:
+  - 320
+  - 154
+  - 53
+  - 1
+  viewBox:
+  - 53
+  - 1
+  points: 0,0 53,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+- elementId: reference-group
+  elementType: text
+  bounds:
+  - 461
+  - 255
+  - 540
+  - 29
+  content:
+    text: 三份主要参考
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$teal"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: out-of-entry
+  elementType: line
+  bounds:
+  - 325
+  - 382
+  - 92
+  - 1
+  viewBox:
+  - 92
+  - 1
+  points: 0,0 92,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+- elementId: route-spine
+  elementType: line
+  bounds:
+  - 417
+  - 303
+  - 1
+  - 130
+  viewBox:
+  - 1
+  - 130
+  points: 0,0 0,130
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+- elementId: visual-route
+  elementType: line
+  bounds:
+  - 417
+  - 303
+  - 34
+  - 1
+  viewBox:
+  - 34
+  - 1
+  points: 0,0 34,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+  arrow:
+  - null
+  - arrow
+- elementId: visual-file
+  elementType: text
+  bounds:
+  - 461
+  - 286
+  - 535
+  - 34
+  content:
+    text: visual-direction.md
+    fontSize: 24
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: visual-role
+  elementType: text
+  bounds:
+  - 463
+  - 315
+  - 535
+  - 28
+  content:
+    text: 形成视觉方向、规则与参考迁移方案
+    fontSize: 18
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: techniques-route
+  elementType: line
+  bounds:
+  - 417
+  - 368
+  - 34
+  - 1
+  viewBox:
+  - 34
+  - 1
+  points: 0,0 34,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+  arrow:
+  - null
+  - arrow
+- elementId: techniques-file
+  elementType: text
+  bounds:
+  - 461
+  - 351
+  - 535
+  - 34
+  content:
+    text: improvement-techniques.md
+    fontSize: 24
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: techniques-role
+  elementType: text
+  bounds:
+  - 463
+  - 380
+  - 535
+  - 28
+  content:
+    text: 按问题优化、专项打磨或独立评估
+    fontSize: 18
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: validation-route
+  elementType: line
+  bounds:
+  - 417
+  - 433
+  - 34
+  - 1
+  viewBox:
+  - 34
+  - 1
+  points: 0,0 34,0
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+  arrow:
+  - null
+  - arrow
+- elementId: validation-file
+  elementType: text
+  bounds:
+  - 461
+  - 416
+  - 535
+  - 34
+  content:
+    text: validation-and-feedback.md
+    fontSize: 24
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: validation-role
+  elementType: text
+  bounds:
+  - 463
+  - 445
+  - 535
+  - 28
+  content:
+    text: 核验页面、收尾记录与历史回顾
+    fontSize: 18
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: resources
+  elementType: shape
+  shapeName: rect
+  bounds:
+  - 74
+  - 478
+  - 932
+  - 31
+  fill:
+    type: solid
+    color: "$light"
+- elementId: resources-note
+  elementType: text
+  bounds:
+  - 88
+  - 479
+  - 899
+  - 28
+  content:
+    text: 按需阅读 references/materials/　·　随包保留 licenses/
+    fontSize: 18
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$teal"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: deliverable-stem
+  elementType: line
+  bounds:
+  - 137
+  - 521
+  - 1
+  - 23
+  viewBox:
+  - 1
+  - 23
+  points: 0,0 0,23
+  curve: sharp
+  border:
+    style: solid
+    width: 2
+    color: "$teal"
+  arrow:
+  - null
+  - arrow
+- elementId: outputs
+  elementType: text
+  bounds:
+  - 55
+  - 554
+  - 458
+  - 37
+  content:
+    text: 页面与使用反馈
+    fontSize: 27
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: outputs-detail
+  elementType: text
+  bounds:
+  - 56
+  - 595
+  - 463
+  - 29
+  content:
+    text: 获准改动 → 目标项目　·　验收与评估 → 用户
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: records-detail
+  elementType: text
+  bounds:
+  - 56
+  - 626
+  - 463
+  - 29
+  content:
+    text: 获准保存的 Markdown → 包外反馈目录
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: footer-divider
+  elementType: line
+  bounds:
+  - 528
+  - 557
+  - 1
+  - 93
+  viewBox:
+  - 1
+  - 93
+  points: 0,0 0,93
+  curve: sharp
+  border:
+    style: solid
+    width: 1
+    color: "$rule"
+- elementId: maintenance
+  elementType: text
+  bounds:
+  - 552
+  - 554
+  - 460
+  - 37
+  content:
+    text: 仓库维护资料
+    fontSize: 27
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$ink"
+    bold: true
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: maintenance-files
+  elementType: text
+  bounds:
+  - 553
+  - 595
+  - 455
+  - 29
+  content:
+    text: SOURCES.md　·　upstream/　·　specs/
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
+- elementId: maintenance-detail
+  elementType: text
+  bounds:
+  - 553
+  - 626
+  - 455
+  - 29
+  content:
+    text: 供维护者回查来源、许可与验收
+    fontSize: 19
+    fontFamily:
+      latin: Liter
+      ea: MiSans
+    color: "$secondary"
+    bold: false
+    align:
+    - left
+    - middle
+    wrap: false
