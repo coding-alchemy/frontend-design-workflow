@@ -2,17 +2,17 @@
 
 | 元数据 | 内容 |
 | --- | --- |
-| 文档版本 | V0.4 |
+| 文档版本 | V0.6 |
 | 文档状态 | 索引工作流已批准，各执行计划的状态见第 1 节。 |
 | 创建日期 | 2026-10-16 |
-| 修订日期 | 2026-11-28（独立副本与来源维护验收完成） |
+| 修订日期 | 2026-12-13 |
 | 适用范围 | `frontend-design-workflow` 模块的执行计划 |
 
 ## 1. 当前计划
 
 当前无未完成计划。
 
-初版六票、六项评审修复的两票、V0.3 的两票、V0.4 的跨会话披露票、来源说明修复票、daymade 参数补正票及独立副本与来源维护三票均已完成直接验收，按生命周期移除对应路线图与票。验收范围见[需求的审批、实施与验收记录](../2026-10-15-frontend-design-workflow-requirements.md#11-审批实施与验收记录)，现行行为见[模块说明](../../README.md)、[设计](../2026-10-16-frontend-design-workflow-design.md)及[未发布变更](../../CHANGELOG.md)。
+[项目实现文档](../../docs/frontend-design-workflow-implementation.md)说明现行行为，第 10 节收录[页面改善与结果验证](../../docs/frontend-design-workflow-implementation.md#10-页面改善与结果验证)，附录保留[此前的审批与验收](../../docs/frontend-design-workflow-implementation.md#11-审批实施与验收记录)。另见[模块说明](../../README.md)和[变更记录](../../CHANGELOG.md)。
 
 ## 2. 规格和计划工作流
 

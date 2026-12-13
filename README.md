@@ -13,8 +13,10 @@
 ## 文档
 
 - [使用文档](docs/frontend-design-workflow-usage.md)涵盖复制步骤、请求示例、验收方式和反馈权限。
-- [实现文档](docs/frontend-design-workflow-implementation.md)收录架构、任务流程及需求与设计全文。
-- [实施与验收记录](specs/2026-10-15-frontend-design-workflow-requirements.md#11-审批实施与验收记录)记录已验证的场景和适用范围。产品变化见[变更记录](CHANGELOG.md)。
+- [项目实现文档](docs/frontend-design-workflow-implementation.md)说明整个项目的架构、页面工作流、反馈与来源管理，附录保留历史需求和设计。
+- [页面改善与结果验证](docs/frontend-design-workflow-implementation.md#10-页面改善与结果验证)记录了订单页对照和纸灯页实测。[此前的审批与验收](docs/frontend-design-workflow-implementation.md#11-审批实施与验收记录)可在附录查阅。产品变化见[变更记录](CHANGELOG.md)。
+
+历史验收覆盖 Chrome 中代表订单页的视觉对照、窄屏、关键操作和多页订单 PDF。跨浏览器表现、实体打印、真人效率与偏好仍待验证。
 
 ## 来源与许可
 
